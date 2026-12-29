@@ -2,9 +2,6 @@
 
 # Millet-i Kadime: Türk Karakterolojisi ve Kültürel Genom Araştırması
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 Türk milletinin binlerce yıllık tarihsel derinliğinden süzülüp gelen temel karakteristik özelliklerini, toplumsal dinamiklerini ve kültürel sabitlerini disiplinlerarası bir perspektifle inceleyen açık kaynaklı bir araştırma ve dokümantasyon merkezidir.
 
 ---
